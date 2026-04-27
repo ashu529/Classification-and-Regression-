@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 import torch.optim as optim
 from torch.utils.data import Dataset, DataLoader
-from sklearn.datasets import load_iris
+from sklearn.datasets import load_wine
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import accuracy_score, classification_report
@@ -49,9 +49,9 @@ class ClassificationNN(nn.Module):
 # 3. Preprocessing Functions
 # ==========================================
 def load_and_preprocess_data():
-    """Loads Iris dataset, prints stats, normalizes, and splits the data."""
-    print("--- Loading Iris Dataset ---")
-    data = load_iris()
+    """Loads Wine dataset, prints stats, normalizes, and splits the data."""
+    print("--- Loading Wine Dataset ---")
+    data = load_wine()
     X = data.data
     y = data.target
     target_names = data.target_names

@@ -12,9 +12,9 @@ The assignment is divided into two distinct projects:
 * **Model:** Feedforward Neural Network (Linear -> ReLU -> Linear -> ReLU -> Linear).
 * **Metrics:** Mean Absolute Error (MAE), Mean Squared Error (MSE), R² Score.
 
-### 2. [Classification Task: Iris Species Predictor](./classification%20-%20Iris%20species%20predictor)
-* **Dataset:** Iris Flower Dataset (loaded via `sklearn.datasets`).
-* **Objective:** Classify Iris flowers into one of three species (*setosa, versicolor, virginica*) based on sepal and petal measurements.
+### 2. [Classification Task: Wine Variety Classifier](./classification%20-%20Wine%20Variety%20Classifier)
+* **Dataset:** Wine Recognition Dataset (loaded via `sklearn.datasets`).
+* **Objective:** Classify types of wine into three varieties based on chemical analysis.
 * **Model:** Multiclass Feedforward Neural Network (Linear -> ReLU -> Linear -> ReLU -> Linear -> CrossEntropyLoss).
 * **Metrics:** Accuracy Score, Precision, Recall, and F1-Score.
 
@@ -24,8 +24,8 @@ The assignment is divided into two distinct projects:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Mohit-cmd-jpg/Regression-and-Classification-Project.git
-   cd Regression-and-Classification-Project
+   git clone https://github.com/ashu529/Classification-and-Regression-.git
+   cd Classification-and-Regression-
    ```
 
 2. Install the necessary dependencies (applies to both tasks):
@@ -36,13 +36,13 @@ The assignment is divided into two distinct projects:
 3. **To run the Regression Task:**
    ```bash
    cd "regression - Medical insurance bill predictor"
-   python train_regression.py
+   py train_regression.py
    ```
 
 4. **To run the Classification Task:**
    ```bash
-   cd "classification - Iris species predictor"
-   python train_classification.py
+   cd "classification - Wine Variety Classifier"
+   py train_classification.py
    ```
 
 ## 📝 Assignment Requirements Met
